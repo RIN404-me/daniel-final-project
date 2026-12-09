@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liahn Ruth U. Daniel | Portfolio</title>
+ 
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #111111;
+      --color-brand-dark: #000000;
+      --color-brand-deep: #0a0a0a;
+      --color-brand-light: #e5e5e5;
+      --color-brand-tint: #f4f4f4;
+      --color-brand-surface: #fafafa;
+      --font-heading: "Plus Jakarta Sans", sans-serif;
+      --font-body: "Inter", sans-serif;
+    }
+  </style>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+ 
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-brand-tint text-neutral-900 font-body antialiased selection:bg-black selection:text-white overflow-x-hidden">
+
+ 
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-neutral-200">
+    <nav class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between" aria-label="Primary Navigation">
+      <a href="#home" class="font-heading font-extrabold text-lg sm:text-xl tracking-tight text-black flex items-center gap-2">
+        <span>LRD<span class="text-neutral-500">.</span></span>
+      </a>
+
+      <ul class="flex items-center gap-3 sm:gap-7 text-xs sm:text-sm font-medium text-neutral-700">
+        <li><a href="#about" class="nav-link py-1 hover:text-black transition-colors">About Me</a></li>
+        <li><a href="#skills" class="nav-link py-1 hover:text-black transition-colors">Skills</a></li>
+        <li><a href="#projects" class="nav-link py-1 hover:text-black transition-colors">Projects</a></li>
+        <li><a href="#contact" class="nav-link py-1 hover:text-black transition-colors">Contact</a></li>
+        <li>
+          <a href="#exhibit" class="inline-flex items-center gap-1.5 pl-4 pr-1.5 py-1.5 rounded-full bg-black text-white hover:bg-neutral-800 transition-all shadow-sm">
+            <span>Exhibit</span>
+            <span class="w-6 h-6 rounded-full bg-white/15 flex items-center justify-center text-xs">→</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="space-y-12 sm:space-y-16 py-6 sm:py-10 px-4 sm:px-8">
+
+    <!-- header -->
+    <section id="home" class="max-w-6xl mx-auto">
+      <div class="rounded-[2rem] bg-white border border-neutral-200 shadow-sm overflow-hidden pb-10 sm:pb-12">
+
+       
+        <div class="relative h-44 sm:h-60 md:h-72 w-full bg-neutral-100 border-b border-neutral-200 overflow-hidden">
+          <img 
+            src="images/gojoheader2.png" 
+            alt="Gojo manga header banner" 
+            class="w-full h-full object-cover object-center grayscale contrast-110"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 px-6 sm:px-10 -mt-16 sm:-mt-20 flex flex-col items-center text-center space-y-4">
+          <div class="w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden border-4 border-white bg-neutral-100 shadow-lg ring-2 ring-black/15">
+            <img 
+              src="images/pic.jpg" 
+              alt="Formal portrait of Liahn Ruth U. Daniel" 
+              class="w-full h-full object-cover object-top"
+            />
+          </div>
+
+          <div class="space-y-2.5 max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-neutral-100 text-neutral-900 border border-neutral-200 text-xs font-semibold">
+            </div>
+
+            <h1 class="font-heading font-extrabold text-3xl sm:text-5xl text-black tracking-tight">
+              Liahn Ruth U. Daniel
+            </h1>
+
+            <p class="text-base sm:text-lg text-neutral-700 leading-relaxed">
+              BSIT student & aspiring UI/UX designer turning ideas into clean, helpful digital experiences.
+            </p>
+
+            <p class="text-xs sm:text-sm text-neutral-500">
+              Building this portfolio for my future projects
+            </p>
+          </div>
+
+          <div class="pt-2 flex flex-wrap justify-center gap-3">
+            <a href="#projects" class="px-5 py-2.5 rounded-full bg-black text-white text-xs sm:text-sm font-semibold hover:bg-neutral-800 transition-colors shadow-sm">
+              See Projects
+            </a>
+            <a href="#video" class="px-5 py-2.5 rounded-full bg-neutral-100 text-black border border-neutral-300 text-xs sm:text-sm font-semibold hover:bg-neutral-200 transition-colors">
+              Watch Intro
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- intro -->
+    <section id="video" class="max-w-6xl mx-auto">
+      <div class="bg-white rounded-[2rem] p-6 sm:p-10 border border-neutral-200 shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-neutral-100 text-black border border-neutral-200 text-xs font-bold uppercase tracking-wider">Video Introduction</span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl text-black mt-2"></h2>
+          </div>
+          <p class="text-xs sm:text-sm text-neutral-500 max-w-sm">
+           
+          </p>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden bg-black aspect-video border border-neutral-300">
+          <video 
+            controls 
+            preload="metadata" 
+            class="w-full h-full object-cover"
+            poster="images/profile.jpg"
+          >
+            <source src="video/30sec.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- aboutme -->
+    <section id="about" class="max-w-6xl mx-auto space-y-6">
+      <div class="flex items-end justify-between px-1">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-neutral-500">About Me</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-black mt-1"> </h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+       
+        <div class="lg:col-span-7 rounded-[2rem] p-7 sm:p-10 bg-gradient-to-br from-white via-neutral-50 to-neutral-200/70 border border-neutral-200 shadow-sm flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+           
+            <h3 class="font-heading font-bold text-2xl text-black">About Me</h3>
+            <p class="text-neutral-800 text-sm sm:text-base leading-relaxed">
+              Hi! I'm <strong>Liahn Ruth U. Daniel</strong>, 19 years old, from Capiz, Philippines. I am currently a second-year Information Technology student at Filamer Christian University. I'm a fun and creative person who loves the color green, watching anime, playing games, and eating chocolate. I also enjoy designing whenever I have a new idea or feel inspired to create something. I like learning new things, even when they give me a headache, because I enjoy discovering what I'm capable of doing.
+            </p>
+            <p class="text-neutral-800 text-sm sm:text-base leading-relaxed">
+              In the future, I hope to become successful while still being myself. I want to keep learning, try new things, and create something I can be proud of. Most importantly, I want to reach my dreams while staying happy and never losing the person I am.
+          </div>
+        </div>
+
+
+        <div class="lg:col-span-5 grid grid-cols-1 gap-6">
+          <div class="rounded-[2rem] p-7 bg-white border border-neutral-200 shadow-sm space-y-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-neutral-500">How I Got Into Tech</span>
+            <p class="text-neutral-700 text-sm sm:text-base leading-relaxed">
+              I got interested in IT because I grew up using computers and became curious about how they work. I used to fix computer hardware, and my dad also encouraged me to take this course because of its future opportunities. Although IT can be a headache sometimes, I still find it fun and enjoy learning new things along the way.
+            </p>
+          </div>
+
+          <div class="rounded-[2rem] p-7 bg-gradient-to-br from-neutral-900 to-black text-white shadow-md space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-white text-xs font-semibold">What Drives Me</span>
+            <p class="text-neutral-200 text-sm sm:text-base leading-relaxed">
+             I want to create useful systems, solve problems, and explore my creativity through designing. I hope to keep learning, improve my skills, and turn my ideas into something meaningful. My goal is to become a successful IT professional while enjoying what I do.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="max-w-6xl mx-auto space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-neutral-500">Skills / Tools</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-black mt-1">Tools I Work With</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="rounded-[2rem] p-7 sm:p-8 bg-gradient-to-b from-neutral-100 to-white border border-neutral-200 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-2">
+            <h3 class="font-heading font-bold text-xl text-black">Front-End</h3>
+            <p class="text-xs sm:text-sm text-neutral-600">Building clean, structured, and responsive web layouts.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-300 text-xs sm:text-sm font-semibold text-black">HTML</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-300 text-xs sm:text-sm font-semibold text-black">CSS</span>
+          </div>
+        </div>
+
+        <div class="rounded-[2rem] p-7 sm:p-8 bg-white border border-neutral-200 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-2">
+            <h3 class="font-heading font-bold text-xl text-black">Back-End</h3>
+            <p class="text-xs sm:text-sm text-neutral-600">Writing logic, data handling, and practical programming scripts.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-2 rounded-full bg-neutral-100 border border-neutral-200 text-xs sm:text-sm font-semibold text-black">Python</span>
+          </div>
+        </div>
+
+       
+        <div class="rounded-[2rem] p-7 sm:p-8 bg-gradient-to-b from-white to-neutral-100 border border-neutral-200 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-2">
+            <h3 class="font-heading font-bold text-xl text-black">Designs</h3>
+            <p class="text-xs sm:text-sm text-neutral-600">Crafting wireframes, interfaces, and visual assets.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-300 text-xs sm:text-sm font-semibold text-black">Figma</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-300 text-xs sm:text-sm font-semibold text-black">Canva</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="projects" class="max-w-6xl mx-auto space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-neutral-500">Projects</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-black mt-1">Featured Work</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+       
+        <article class="rounded-[2rem] p-6 sm:p-7 bg-gradient-to-b from-neutral-100 to-white border border-neutral-200 shadow-sm flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <h3 class="font-heading font-bold text-lg text-black">ORBYTE – Smart Campus IT Support Prototype</h3>
+            <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+              A support system prototype about Smart Campus IT support.
+            </p>
+            <p class="text-xs text-neutral-800 pt-1"><strong>My Role:</strong> Project Manager and UI/UX Designer</p>
+            <p class="text-xs text-neutral-800"><strong>Tools:</strong> Figma</p>
+          </div>
+          <div class="aspect-video rounded-2xl overflow-hidden border border-neutral-200 bg-white">
+            <img 
+              src="images/orbyte.png" 
+              alt="ORBYTE Smart Campus IT Support Prototype in Figma" 
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </article>
+
+  
+        <article class="rounded-[2rem] p-6 sm:p-7 bg-white border border-neutral-200 shadow-sm flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <h3 class="font-heading font-bold text-lg text-black">Photo Gallery</h3>
+            <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+             A pocket universe / gallery about my self.
+            </p>
+            <p class="text-xs text-neutral-800 pt-1"><strong>My Role:</strong> Web Designer / Developer</p>
+            <p class="text-xs text-neutral-800"><strong>Tools:</strong> HTML and CSS</p>
+          </div>
+          <div class="aspect-video rounded-2xl overflow-hidden border border-neutral-200 bg-neutral-50">
+            <img 
+              src="images/gridgallery.png" 
+              alt="pocket universe" 
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </article>
+
+       
+        <article class="md:col-span-2 rounded-[2rem] p-6 sm:p-7 bg-gradient-to-r from-white via-neutral-50 to-neutral-100 border border-neutral-200 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-6 space-y-2">
+            <h3 class="font-heading font-bold text-lg text-black">Business Card</h3>
+            <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+              A simple business card design that represents my personal brand and contact information.
+            </p>
+            <p class="text-xs text-neutral-800 pt-1"><strong>My Role:</strong> Web Designer & Front-End Developer</p>
+            <p class="text-xs text-neutral-800"><strong>Tools:</strong> HTML and CSS</p>
+          </div>
+          <div class="md:col-span-6 aspect-video rounded-2xl overflow-hidden border border-neutral-200 bg-white">
+            <img 
+              src="images/businesscard.png" 
+              alt="businesscard" 
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="max-w-6xl mx-auto">
+      <div class="rounded-[2rem] p-7 sm:p-10 bg-gradient-to-br from-neutral-900 to-black text-white shadow-md space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-neutral-400">Contact</span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl mt-1">Get In Touch</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <a href="tel:09934861175" class="p-5 rounded-2xl bg-white/10 hover:bg-white/20 transition-colors border border-white/15">
+            <p class="text-xs uppercase tracking-wider text-neutral-400 mb-1">Contact Number</p>
+            <p class="font-semibold text-sm sm:text-base break-all">09934861175</p>
+          </a>
+
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="p-5 rounded-2xl bg-white/10 hover:bg-white/20 transition-colors border border-white/15">
+            <p class="text-xs uppercase tracking-wider text-neutral-400 mb-1">Facebook</p>
+            <p class="font-semibold text-sm sm:text-base">Liahn Ruth Daniel</p>
+          </a>
+
+          <a href="mailto:ldaniel@filamer.edu.ph" class="p-5 rounded-2xl bg-white/10 hover:bg-white/20 transition-colors border border-white/15">
+            <p class="text-xs uppercase tracking-wider text-neutral-400 mb-1">Gmail</p>
+            <p class="font-semibold text-sm sm:text-base break-all">ldaniel@filamer.edu.ph</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="exhibit" class="max-w-6xl mx-auto space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-neutral-500">Exhibit</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-black mt-1">Exhibit Gallery</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+  
+        <article class="rounded-[2rem] p-6 sm:p-7 bg-gradient-to-b from-neutral-100 to-white border border-neutral-200 shadow-sm flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <h3 class="font-heading font-bold text-lg text-black">Boolean Squad at the Exhibit</h3>
+            <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed"> First team that our group encountered at the exhibit. They were very friendly and welcoming, and they explained their project to us in a way that was easy to understand.
+            </p>
+          </div>
+          <div class="aspect-video rounded-2xl overflow-hidden border border-neutral-200 bg-white">
+            <img
+              src="images/exhibitnila1.jpg"
+              alt="Boolean Squad at the exhibit"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </article>
+
+        <article class="rounded-[2rem] p-6 sm:p-7 bg-white border border-neutral-200 shadow-sm flex flex-col justify-between space-y-5">
+          <div class="space-y-2">
+            <h3 class="font-heading font-bold text-lg text-black">With Sir Villy</h3>
+            <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+              Having a conversation with sir villy about the exhibit and the projects we attended and took a picture with him.
+            </p>
+          </div>
+          <div class="aspect-video rounded-2xl overflow-hidden border border-neutral-200 bg-neutral-50">
+            <img
+              src="images/exhibitwsir.jpg"
+              alt="With Sir Villy"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </article>
+
+        <article class="md:col-span-2 rounded-[2rem] p-6 sm:p-7 bg-gradient-to-r from-white via-neutral-50 to-neutral-100 border border-neutral-200 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-6 space-y-2">
+            <h3 class="font-heading font-bold text-lg text-black">With Eskowbidow Team</h3>
+            <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+             My favorite project at the exhibit was Eskowbidow. 
+            </p>
+          </div>
+          <div class="md:col-span-6 aspect-video rounded-2xl overflow-hidden border border-neutral-200 bg-white">
+            <img
+              src="images/exhibitnila2.jpg"
+              alt="With Eskowbidow Team"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </article>
+      </div>
+
+      <div class="rounded-[2rem] p-7 sm:p-10 bg-gradient-to-br from-white via-neutral-50 to-neutral-100 border border-neutral-200 shadow-sm space-y-3">
+        <h3 class="font-heading font-bold text-xl text-black">My Exhibit Experience</h3>
+        <p class="text-neutral-800 text-sm sm:text-base leading-relaxed">
+         Among all the projects we explored, the one I enjoyed the most was Eskowbidow. I really enjoyed playing it because it had so many interesting features, such as scanning QR codes to access different guns and medkits, as well as using hand tracking to shoot at the zombies approaching the player. At first, I struggled a little to understand how to play, but once I got the hang of it, I genuinely enjoyed the experience. Through this exhibit, I learned that there are so many things we can create through coding and technology. I was surprised by how developers can turn their ideas into actual applications, games, and interactive experiences using their knowledge and creativity. As for what I would like to build when I reach third year, I honestly haven't decided yet since I haven't fully brainstormed an idea for an application. However, I hope that when I get the opportunity to create my own project, I can build something both useful and enjoyable, just like the projects our seniors presented to us.
+        </p>
+      </div>
+    </section>
+
+    
+<!-- sir pasugti lang ko di plz, thank u :3 -->
+<div class="fixed bottom-4 right-4 z-50">
+  <audio id="bg-music" loop preload="metadata">
+    <source src="audio/gojomp3.mp3" type="audio/mpeg" />
+  </audio>
+  <button
+    type="button"
+    aria-label="Play or pause background music"
+    onclick="const a = document.getElementById('bg-music'); if (a.paused) { a.play(); this.textContent = '★'; } else { a.pause(); this.textContent = '☆'; }"
+    class="w-10 h-10 rounded-full bg-white/90 backdrop-blur-md border border-neutral-300 text-black text-base shadow-sm hover:bg-black hover:text-white transition-colors flex items-center justify-center cursor-pointer"
+  >
+    ☆
+  </button>
+</div>
+  </main>
+
+</body>
+</html>
